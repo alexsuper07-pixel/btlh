@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Examen de Computación Básica</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f4f4; }
+        .contenedor-examen { max-width: 800px; margin: auto; padding: 20px; background-color: #fff; border-radius: 8px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); }
+        h1 { text-align: center; color: #333; }
+        .pregunta { margin-bottom: 25px; padding: 15px; border-bottom: 1px solid #eee; }
+        .pregunta h3 { margin: 0 0 10px; color: #555; }
+        .pregunta input[type="radio"] { margin-right: 8px; }
+        .pregunta label { cursor: pointer; display: block; padding: 5px 0; }
+        button { 
+            display: block; width: 100%; padding: 15px; font-size: 18px; 
+            color: #fff; background-color: #007BFF; border: none; 
+            border-radius: 5px; cursor: pointer; transition: background-color 0.3s ease; 
+        }
+        button:hover { background-color: #0056b3; }
+        #resultado { margin-top: 30px; padding: 15px; text-align: center; font-size: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor-examen">
+        <h1>Examen de Computación Básica</h1>
+         <h2 id="nombre-alumno"></h2> <form id="examenForm">
+        <form id="examenForm">
+            <div class="pregunta">
+                <h3>1. ¿Cuál de los siguientes es un ejemplo de software?</h3>
+                <label><input type="radio" name="p1" value="a"> Monitor</label>
+                <label><input type="radio" name="p1" value="b"> Microsoft Word</label>
+                <label><input type="radio" name="p1" value="c"> Teclado</label>
+                <label><input type="radio" name="p1" value="d"> Ratón</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>2. ¿Qué componente de una computadora es conocido como el "cerebro"?</h3>
+                <label><input type="radio" name="p2" value="a"> Disco Duro</label>
+                <label><input type="radio" name="p2" value="b"> RAM</label>
+                <label><input type="radio" name="p2" value="c"> CPU</label>
+                <label><input type="radio" name="p2" value="d"> Tarjeta Madre</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>3. ¿Cuál de las siguientes es una unidad de medida más grande que un Gigabyte?</h3>
+                <label><input type="radio" name="p3" value="a"> Megabyte (MB)</label>
+                <label><input type="radio" name="p3" value="b"> Kilobyte (KB)</label>
+                <label><input type="radio" name="p3" value="c"> Terabyte (TB)</label>
+                <label><input type="radio" name="p3" value="d"> Byte (B)</label>
+            </div>
+            
+            <div class="pregunta">
+                <h3>4. ¿Qué tipo de periférico permite introducir información en una computadora?</h3>
+                <label><input type="radio" name="p4" value="a"> Periférico de Salida</label>
+                <label><input type="radio" name="p4" value="b"> Periférico de Almacenamiento</label>
+                <label><input type="radio" name="p4" value="c"> Periférico de Entrada</label>
+                <label><input type="radio" name="p4" value="d"> Unidad de Procesamiento</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>5. ¿Cuál de los siguientes es un ejemplo de sistema operativo?</h3>
+                <label><input type="radio" name="p5" value="a"> Google Chrome</label>
+                <label><input type="radio" name="p5" value="b"> Windows</label>
+                <label><input type="radio" name="p5" value="c"> Adobe Photoshop</label>
+                <label><input type="radio" name="p5" value="d"> Microsoft Excel</label>
+            </div>
+            
+            <div class="pregunta">
+                <h3>6. ¿Qué significa la sigla RAM?</h3>
+                <label><input type="radio" name="p6" value="a"> Random Access Memory</label>
+                <label><input type="radio" name="p6" value="b"> Read Only Memory</label>
+                <label><input type="radio" name="p6" value="c"> Running Application Memory</label>
+                <label><input type="radio" name="p6" value="d"> Rapid Access Module</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>7. ¿Qué es un firewall en el contexto de la ciberseguridad?</h3>
+                <label><input type="radio" name="p7" value="a"> Un tipo de virus informático</label>
+                <label><input type="radio" name="p7" value="b"> Un programa para acelerar la computadora</label>
+                <label><input type="radio" name="p7" value="c"> Un dispositivo que bloquea el acceso no autorizado a una red</label>
+                <label><input type="radio" name="p7" value="d"> Un accesorio para el monitor</label>
+            </div>
+            
+            <div class="pregunta">
+                <h3>8. ¿Qué es la computación en la nube?</h3>
+                <label><input type="radio" name="p8" value="a"> El uso de computadoras que flotan en el aire</label>
+                <label><input type="radio" name="p8" value="b"> Una red de computadoras que solo funciona con mal tiempo</label>
+                <label><input type="radio" name="p8" value="c"> Almacenamiento de datos en la memoria RAM</label>
+                <label><input type="radio" name="p8" value="d"> El almacenamiento y acceso a datos a través de Internet</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>9. Una URL se utiliza para:</h3>
+                <label><input type="radio" name="p9" value="a"> Borrar archivos de una computadora</label>
+                <label><input type="radio" name="p9" value="b"> Localizar y acceder a una página web o recurso en Internet</label>
+                <label><input type="radio" name="p9" value="c"> Conectar dos computadoras físicamente</label>
+                <label><input type="radio" name="p9" value="d"> Escribir código de programación</label>
+            </div>
+            
+            <div class="pregunta">
+                <h3>10. ¿Qué es un algoritmo?</h3>
+                <label><input type="radio" name="p10" value="a"> Un tipo de virus informático</label>
+                <label><input type="radio" name="p10" value="b"> Un lenguaje de programación</label>
+                <label><input type="radio" name="p10" value="c"> Una secuencia de pasos lógicos para resolver un problema</label>
+                <label><input type="radio" name="p10" value="d"> El componente físico de una computadora</label>
+            </div>
+
+            <button type="button" onclick="calcularNota()">Calcular Nota</button>
+        </form>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script src="examen.js"></script>
+
+</body>
+</html>
